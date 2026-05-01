@@ -1,7 +1,3 @@
-# Luan Le
-
-Self-taught frontend developer focused on React, TypeScript, JavaScript, and building practical web applications.
-
 ## Featured projects
 
 - Gym Tracker — React, TypeScript, Supabase
