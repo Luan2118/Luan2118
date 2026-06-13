@@ -1,6 +1,3 @@
-## Featured projects
+# Main projects
 
-- Gym Tracker — React, TypeScript, Supabase
-- Finance Tracker — HTML, CSS, JavaScript, Node.js, Express, MongoDB
-
-Currently preparing for junior frontend developer roles.
+Pinned below are the main projects I use to show my frontend and full-stack application work.
